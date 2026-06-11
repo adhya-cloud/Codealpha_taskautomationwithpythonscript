@@ -1,0 +1,6 @@
+Hello team,
+Please contact rahul.sharma@example.com for project updates.
+For admissions, write to admissions2026@college.edu.
+Support email: help-desk@company.co.in
+Duplicate test: rahul.sharma@example.com
+Invalid examples like hello@ or @site.com should not be selected.

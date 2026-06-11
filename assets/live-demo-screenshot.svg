@@ -1,0 +1,21 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#101214"/>
+  <rect x="80" y="70" width="1120" height="580" rx="14" fill="#0B0F12" stroke="#2C333A" stroke-width="2"/>
+  <rect x="80" y="70" width="1120" height="52" rx="14" fill="#1E252B"/>
+  <circle cx="113" cy="96" r="8" fill="#FF5F56"/>
+  <circle cx="141" cy="96" r="8" fill="#FFBD2E"/>
+  <circle cx="169" cy="96" r="8" fill="#27C93F"/>
+  <text x="200" y="102" fill="#DDE4EA" font-family="Consolas, monospace" font-size="20" font-weight="700">Task Automation Toolkit - Live Demo</text>
+  <text x="112" y="168" fill="#58A6FF" font-family="Consolas, monospace" font-size="22">PS&gt; python task_automation_toolkit.py</text>
+  <text x="112" y="220" fill="#E6EDF3" font-family="Consolas, monospace" font-size="22">================================================================</text>
+  <text x="112" y="255" fill="#F0F6FC" font-family="Consolas, monospace" font-size="22">                    Task Automation Toolkit</text>
+  <text x="112" y="290" fill="#E6EDF3" font-family="Consolas, monospace" font-size="22">================================================================</text>
+  <text x="112" y="340" fill="#D1D7E0" font-family="Consolas, monospace" font-size="22">1. Move all .jpg/.jpeg files from a folder</text>
+  <text x="112" y="380" fill="#D1D7E0" font-family="Consolas, monospace" font-size="22">2. Extract all email addresses from a .txt file</text>
+  <text x="112" y="420" fill="#D1D7E0" font-family="Consolas, monospace" font-size="22">3. Scrape the title of a webpage</text>
+  <text x="112" y="460" fill="#D1D7E0" font-family="Consolas, monospace" font-size="22">4. Exit</text>
+  <text x="112" y="520" fill="#58A6FF" font-family="Consolas, monospace" font-size="22">Choose an option (1-4): 2</text>
+  <text x="112" y="568" fill="#3FB950" font-family="Consolas, monospace" font-size="22">Done. 3 unique email address(es) saved to: output/extracted_emails.txt</text>
+  <rect x="112" y="595" width="380" height="34" rx="6" fill="#13231B" stroke="#238636"/>
+  <text x="132" y="618" fill="#7EE787" font-family="Consolas, monospace" font-size="18">Email extraction completed successfully</text>
+</svg>
